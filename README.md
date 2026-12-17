@@ -2,6 +2,11 @@
 
 # ePHP JSON #
 
+> [!WARNING]
+> **This project is deprecated and archived.**
+>
+> `ephp_json` is no longer maintained (along with `ePHP`). JSON support is built natively into **[PinchPi](https://github.com/altenwald/pinchpi)** ([Hex](https://hex.pm/packages/pinchpi)).
+
 Copyright (c) 2017-2019 Altenwald Solutions, S.L.
 
 __Authors:__ "Manuel Rubio" ([`manuel@altenwald.com`](mailto:manuel@altenwald.com)).
